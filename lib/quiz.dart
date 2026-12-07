@@ -1,3 +1,34 @@
+<<<<<<< HEAD
+import 'package:flutter/material.dart';
+import 'package:flutter_application_quiz/start_screen.dart';
+class Quiz extends StatefulWidget {
+  const Quiz({super.key});
+
+  @override
+  State<Quiz> createState() {
+    return _QuizState();
+  }
+}
+
+class _QuizState extends State<Quiz> {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      home: Scaffold(
+        body: Container(
+          decoration: const BoxDecoration(
+            gradient: LinearGradient(
+              colors: [Colors.deepPurple, Color.fromARGB(255, 7, 189, 255)],
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
+            ),
+          ),
+          child: const StartScreen(),
+        ),
+      ),
+    );
+  }
+=======
 import 'package:flutter/material.dart';
 
 class Quiz extends StatelessWidget {
@@ -55,4 +86,5 @@ class Quiz extends StatelessWidget {
       ),
     );
   }
+>>>>>>> a695722fc1dc1faf36a30088746128b7b2dd72b6
 }
